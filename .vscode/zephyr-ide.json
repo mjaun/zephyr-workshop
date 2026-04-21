@@ -1,0 +1,45 @@
+{
+  "projects": {
+    "app": {
+      "name": "app",
+      "buildConfigs": {
+        "build/demo": {
+          "relBoardDir": "boards",
+          "relBoardSubDir": "demo",
+          "board": "demo",
+          "name": "build/demo",
+          "westBuildArgs": [],
+          "westBuildCMakeArgs": [],
+          "confFiles": {
+            "config": [],
+            "overlay": []
+          },
+          "activeProfile": "pyocd"
+        }
+      },
+      "twisterConfigs": {},
+      "confFiles": {
+        "config": [],
+        "overlay": []
+      },
+      "relPath": "app"
+    }
+  },
+  "runnerProfiles": [
+    {
+      "name": "pyocd",
+      "flash": {
+        "kind": "west-flash",
+        "runner": "pyocd"
+      },
+      "debug": {
+        "kind": "launch",
+        "name": "Zephyr IDE: Debug"
+      },
+      "attach": {
+        "kind": "launch",
+        "name": "Zephyr IDE: Attach"
+      }
+    }
+  ]
+}

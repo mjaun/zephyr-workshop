@@ -1,0 +1,26 @@
+{
+  "name": "${localWorkspaceFolderBasename}",
+  "image": "ghcr.io/mjaun/zephyr-workshop:1.0.0",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workdir,type=bind",
+  "workspaceFolder": "/workdir",
+  "privileged": true,
+  "runArgs": [
+    "--network=host"
+  ],
+  "mounts": [
+    "type=bind,source=/dev,target=/dev"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        // extensions from mylonics.zephyr-ide-extension-pack with pinned versions
+        "mylonics.zephyr-ide@4.2.0",
+        "ms-vscode.cpptools@1.35.6",
+        "ms-vscode.vscode-serial-monitor@0.13.1",
+        "twxs.cmake@0.0.17",
+        "kylemicallefbonnici.dts-lsp@0.14.6",
+        "/opt/vscode-extensions/cortex-debug.vsix"
+      ]
+    }
+  }
+}
